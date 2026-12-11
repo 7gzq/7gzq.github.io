@@ -157,7 +157,7 @@ IEEE Transactions on Multimedia, vol. 25, pp. 8458-8470, 2023, doi: 10.1109/TMM.
 <div class='paper-box-text' markdown="1">
 
 [GeoRefineNet: Geometric Depth-Guided Refinement for Image Manipulation Localization](https://ieeexplore.ieee.org/document/11831647) 
->D. Xi; **Z. Guo**\*; C. Miao; W. Yang; L. Wang; G. Yang, and X. Liao.
+>D. Xi, **Z. Guo**\*, C. Miao, W. Yang, L. Wang, G. Yang, and X. Liao.
 IEEE Transactions on Multimedia, 2026. (CCF-A)
 [[**Code**]](https://github.com/vpsg-research/GeoRefineNet) <strong><span class='show_paper_citations' data='4FA6C0AAAAAJ:qjMakFHDy7sC'></span></strong>
 
