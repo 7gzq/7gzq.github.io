@@ -161,7 +161,7 @@ IEEE Transactions on Multimedia, vol. 25, pp. 8458-8470, 2023, doi: 10.1109/TMM.
 IEEE Transactions on Multimedia, 2026. (CCF-A)
 [[**Code**]](https://github.com/vpsg-research/GeoRefineNet) <strong><span class='show_paper_citations' data='4FA6C0AAAAAJ:qjMakFHDy7sC'></span></strong>
 
-- This work introduces a novel "geometric depth" clue and resolves feature interference issues, thereby achieving more precise and robust image manipulation localization.
+- This work introduces a novel geometric depth clue and resolves feature interference issues for precise image manipulation localization.
 </div>
 </div>
 
