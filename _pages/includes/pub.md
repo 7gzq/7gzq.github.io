@@ -151,14 +151,27 @@ IEEE Transactions on Multimedia, vol. 25, pp. 8458-8470, 2023, doi: 10.1109/TMM.
 
 <!-- ``ICML 2019`` <span style="color:red">(Oral)</span> [Almost Unsupervised Text to Speech and Automatic Speech Recognition](https://pdfs.semanticscholar.org/9075/a3e6271e5ef4953491488d1776527e632408.pdf), **Yi Ren**, Xu Tan, Tao Qin, Sheng Zhao, Zhou Zhao, Tie-Yan Liu  \| [**Project**](https://speechresearch.github.io/unsuper/) -->
 
-## 🔎 Manipulation Detection and Location
+## 🔎 Multimodal Manipulation Detection and Location
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TIFS 2027</div><img src='images/CMBNet.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TMM 2026</div><img src='images/GeoRefineNet.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[GeoRefineNet: Geometric Depth-Guided Refinement for Image Manipulation Localization](https://ieeexplore.ieee.org/document/11831647) 
+>D. Xi; **Z. Guo**\*; C. Miao; W. Yang; L. Wang; G. Yang, and X. Liao.
+IEEE Transactions on Multimedia, 2026. (CCF-A)
+[[**Code**]](https://github.com/vpsg-research/GeoRefineNet) <strong><span class='show_paper_citations' data='4FA6C0AAAAAJ:qjMakFHDy7sC'></span></strong>
+
+- This work introduces a novel "geometric depth" clue and resolves feature interference issues, thereby achieving more precise and robust image manipulation localization.
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TIFS 2026</div><img src='images/CMBNet.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Bridging Semantic Logic Gaps: A Cognition Inspired Multimodal Boundary Preserving Network for Image Manipulation Localization](https://ieeexplore.ieee.org/document/11783077) 
 >S. Li, **Z. Guo**\*, Y. Li, Z. Li, Y. Diao, G. Yang, and L. Wang.
-IEEE Transactions on Information Forensics and Security, 2027. (CCF-A)
+IEEE Transactions on Information Forensics and Security, 2026. (CCF-A)
 [[**Code**]](https://github.com/vpsg-research/CMB-Net) <strong><span class='show_paper_citations' data='4FA6C0AAAAAJ:qjMakFHDy7sC'></span></strong>
 
 - This work uses LLM-generated semantic cues, combined with hallucination-mitigation and boundary-preserving modules, to achieve superior image manipulation localization.
@@ -218,6 +231,8 @@ Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2026. (CCF
 </div>
 
 
+- ``EITEE 2026`` [Cooperative Cross-level Semantic Alignment and Disentanglement for Multi-Modal Forgery Detection and Grounding]()
+>P. Zhu, D. Ma *, and **Z. Guo**\*. ENGINEERING Information Technology & Electronic Engineering, 2026.
 
 - ``INFFUS 2026`` [Multi-Level Collaborative Optimization for Multi-Modal Media Manipulation Detection and Grounding](https://www.sciencedirect.com/science/article/pii/S1566253526006494)
 >W. Su, **Z. Guo**\*, L. Wang, and Gaobo Yang. Information Fusion, 2026.
