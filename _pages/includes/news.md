@@ -20,21 +20,21 @@
   <li> [2026/03/11] 🎉 One paper was accepted by IEEE TIFS!</li>
   <li> [2026/02/21] 🎉 One paper was accepted by CVPR 2026 (Highlight Paper)!</li>
   <li> [2026/01/18] 🎉 Two papers were accepted by ICASSP 2026!</li>
-  <li> [2025/12/17] 🎓 I was awarded a senior member by China Society of Image and Graphics!</li>
-  <li> [2025/11/20] 🎉 One paper was accepted by EAAI!</li>
-  <li> [2025/11/08] 🎉 Three papers were accepted by AAAI 2026!</li>
-  <li> [2025/10/30] 🎉 One paper was accepted by IEEE TCSVT!</li>
-  <li> [2025/10/19] 🎉 One paper was accepted by KBS!</li>
-  <li> [2025/10/16] 🏆 We won the Best Student Paper Award at the 2025 PRCV Conference!</li>
-  <li> [2025/10/01] 🎉 One paper was accepted by Information Fusion!</li>
-  <li> [2025/08/23] 🎉 One paper was accepted by PRCV 2025!</li>
-  <li> [2025/07/11] 🎉 One paper was accepted by PR!</li>
-  <li> [2025/06/26] 🎉 One paper was accepted by ICCV 2025 (Highlight Paper)!</li>
 </div>
 
 <details id="oldNews">
   <summary class="more-button">  >> More</summary>
   <div class="older-news">
+    <li> [2025/12/17] 🎓 I was awarded a senior member by China Society of Image and Graphics!</li>
+    <li> [2025/11/20] 🎉 One paper was accepted by EAAI!</li>
+    <li> [2025/11/08] 🎉 Three papers were accepted by AAAI 2026!</li>
+    <li> [2025/10/30] 🎉 One paper was accepted by IEEE TCSVT!</li>
+    <li> [2025/10/19] 🎉 One paper was accepted by KBS!</li>
+    <li> [2025/10/16] 🏆 We won the Best Student Paper Award at the 2025 PRCV Conference!</li>
+    <li> [2025/10/01] 🎉 One paper was accepted by Information Fusion!</li>
+    <li> [2025/08/23] 🎉 One paper was accepted by PRCV 2025!</li>
+    <li> [2025/07/11] 🎉 One paper was accepted by PR!</li>
+    <li> [2025/06/26] 🎉 One paper was accepted by ICCV 2025 (Highlight Paper)!</li>
     <li> [2025/04/28] 🎉 Three papers (2 oral, 1 poster) were accepted by ICIC 2025!</li>
     <li> [2025/03/21] 🎉 One paper was accepted by ICME 2025!</li>
     <li> [2025/02/06] 🎉 One paper was accepted by IVC!</li>
