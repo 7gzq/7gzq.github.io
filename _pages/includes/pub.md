@@ -5,7 +5,7 @@ NOTE: Corresponding Authors *, Equal Contribution #
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE S&P 2027</div><img src='images/sp27.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
-[From GAN-Based Models to GPT-5: A Taxonomy-Guided Study of Human Performance in Detecting Deepfake Face Images](https://arxiv.org/abs/2610.23144) 
+[From GAN-Based Models to GPT-5: A Taxonomy-Guided Study of Human Performance in Detecting Deepfake Face Images](https://www.computer.org/csdl/proceedings-article/sp/2027/553600a944/2lvCUQXL5Oo) 
 >**Z. Guo**#, L. Jia#, L. Sun#, X. Chen, G. Yu, L. Wang\*, G. Yang, D. Stillwell, T. Holz, and S. Li\*.
 ‌IEEE Symposium on Security and Privacy‌, 2027. (CCF-A)
 >[[**Code**]](https://doi.org/10.5281/zenodo.22843044) <strong><span class='show_paper_citations' data='4FA6C0AAAAAJ:qjMakFHDy7sC'></span></strong>
@@ -19,7 +19,7 @@ NOTE: Corresponding Authors *, Equal Contribution #
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM MM 2026</div><img src='images/GIFGuard.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
-[GIFGuard: Proactive Forensics against Deepfakes in Facial GIFs via Spatiotemporal Watermarking](https://arxiv.org/abs/2604.26519) 
+[GIFGuard: Proactive Forensics against Deepfakes in Facial GIFs via Spatiotemporal Watermarking](https://dl.acm.org/doi/abs/10.1145/3767308.3836167) 
 >S. Che, **Z. Guo**\*, C. Miao, D. Ma, and G. Yang.
 ACM International Conference on Multimedia, 2026. (CCF-A)
 [[**Code**]](https://github.com/vpsg-research/GIFGuard) <strong><span class='show_paper_citations' data='4FA6C0AAAAAJ:qjMakFHDy7sC'></span></strong>
@@ -182,7 +182,7 @@ IEEE Transactions on Information Forensics and Security, 2026. (CCF-A)
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM MM 2026</div><img src='images/GFrame.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
-[When 2D Cues Fail: Improving Image Manipulation Localization with Reliable 3D Geometry](https://arxiv.org/abs/2607.18040) 
+[When 2D Cues Fail: Improving Image Manipulation Localization with Reliable 3D Geometry](https://dl.acm.org/doi/abs/10.1145/3767308.3836584) 
 >G. Yu, **Z. Guo**\*, D. Ma, and G. Yang.
 ACM International Conference on Multimedia, 2026. (CCF-A)
 [[**Code**]](https://github.com/vpsg-research/GFrame) <strong><span class='show_paper_citations' data='4FA6C0AAAAAJ:qjMakFHDy7sC'></span></strong>
@@ -245,7 +245,7 @@ Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2026. (CCF
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/CAME-Grad.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
-[The Double Dilemma in Multi-Task Radiology Report Generation: A Gradient Dynamics Analysis and Solution](https://arxiv.org/abs/2605.22635) 
+[The Double Dilemma in Multi-Task Radiology Report Generation: A Gradient Dynamics Analysis and Solution](https://proceedings.mlr.press/v306/zhang26bh.html) 
 >E. Zhang, Y. Hao, L. Wang\*, and **Z. Guo**\*.
 International Conference on Machine Learning (ICML), 2026. (CCF-A) 
 [[**Code**]](https://github.com/vpsg-research/CAME-Grad) <strong><span class='show_paper_citations' data='4FA6C0AAAAAJ:qjMakFHDy7sC'></span></strong>
